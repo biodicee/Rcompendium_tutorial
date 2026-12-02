@@ -49,6 +49,13 @@ rcompendium::add_license(license = "GPL-2") #Add a license
 rcompendium::add_compendium(compendium = c("data", "analyses", "R", "figures", "outputs"))
 utils::file.edit(here::here("make.R")) #Add a make.R
 ```
+"data" : store your data
+"analyses" : store your analysis scripts
+"R" : store your functions (and only you functions !)
+"figures" : store your figures
+"outputs" : store your other outputs (tables, results, etc.)
+
+Note that the folders added here by add_compendium are the most basics folders you can create. Feel free to add other later on using th same function.
 
 # III - Load your project
 
@@ -70,4 +77,5 @@ devtools::install_deps(upgrade="never")
 # Load project (packages and functions)
 devtools::load_all()
 ```
-
+And there you go ! You now have a functionnal RCompendium to work with
+No more struggles with setwd() or packages, enjoy ! 
