@@ -12,16 +12,10 @@ Welcome to the tutorial on building your own RCompendium.
 
 # I - Initial setup
 
-## 1 - Positron 
+## 1 - Initilize your environment and Git
 
-First, if it is your first time using Positron, you will need to foloww a few steps to setup your environment. 
-You can follow these instrutions to set up your environment: https://frbcesab.github.io/rsetup/chapters/reproducible-research.html
-
-## 2 - RStudio
-
-TBD
-
-If you have already set up your environment, you can skip to the next section.
+You will need to foloww a few steps to setup your environment and your git
+You can follow the "Configuration" part (at least git/GitHub account) of the instrutions to set up your environment: https://frbcesab.github.io/rsetup/chapters/reproducible-research.html
 
 # II - Create a new RCompendium
 
