@@ -68,7 +68,6 @@ If you need to list some packages in the Imports field, you can add library(pack
 
 ```r
 #Execute the scripts and looks for all packages used in the project and add them to the DESCRIPTION file
-
 rdeps::add_deps()
 
 # Install packages listed in the DESCRIPTION file 
