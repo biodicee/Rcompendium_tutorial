@@ -70,9 +70,11 @@ and add them to the DESCRIPTION file.
 Packages called as library() or require() will be added to the Depends
 field of the DESCRIPTION file  
 Packages called as :: or ::: will be added to the Imports field of the
-DESCRIPTION file  
-If you need to list some packages in the Imports field, you can add
-library(package you want to call) in the setup.R file
+DESCRIPTION file
+
+Note : If you need to list some packages in the Imports field, you can
+add library(package you want to call) in the setup.R file (for example
+library(ggplot2)).
 
 ``` r
 # 
@@ -80,7 +82,7 @@ devtools::install_deps(upgrade="never")
 ```
 
 …will install packages listed in the DESCRIPTION file.  
-Add deps() and install_deps() are not always necessary if no new
+add_deps() and install_deps() are not always necessary if no new
 packages have been added to the project.
 
 ``` r
@@ -112,7 +114,7 @@ git init
 
 If you use Positron, you can instead click on the “Git” tab, then click
 on “Initialize Git Repository” and follow all the steps.  
-You can follow these small exercises to get you accounted to using git
+You can follow these small exercises to get you acquainted to using git
 in your project :  
 [Tuto 1](https://rdatatoolbox.github.io/chapters/ex-git-1.html)  
 [Tuto 1](https://rdatatoolbox.github.io/chapters/ex-git-2.html)
