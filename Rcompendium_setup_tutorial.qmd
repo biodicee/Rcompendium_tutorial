@@ -1,6 +1,6 @@
 ---
-title: "Untitled"
-format: html
+title: "RCompendium tutorial"
+format: gfm
 ---
 
 ---
