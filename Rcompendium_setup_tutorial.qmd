@@ -14,8 +14,8 @@ Welcome to the tutorial on building your own RCompendium.
 
 ## 1 - Initilize your environment and Git
 
-You will need to foloww a few steps to setup your environment and your git
-You can follow the "Configuration" part (at least git/GitHub account) of the instrutions to set up your environment: https://frbcesab.github.io/rsetup/chapters/reproducible-research.html
+You will need to follow a few steps to setup your environment and your git.You will also need to creat a GitHub account if you don't have one yet.
+You can follow the "Configuration" part (at least git/GitHub account) of the instrutions to set up your environment: <https://frbcesab.github.io/rsetup/chapters/reproducible-research.html>
 
 # II - Create a new RCompendium
 
@@ -43,6 +43,7 @@ rcompendium::add_license(license = "GPL-2") #Add a license
 rcompendium::add_compendium(compendium = c("data", "analyses", "R", "figures", "outputs"))
 utils::file.edit(here::here("make.R")) #Add a make.R
 ```
+
 "data" : store your data
 "analyses" : store your analysis scripts
 "R" : store your functions (and only you functions !)
@@ -72,3 +73,23 @@ devtools::load_all()
 ```
 And there you go ! You now have a functionnal RCompendium to work with
 No more struggles with setwd() or packages, enjoy ! 
+
+# IV - Git
+
+First, check that git is correctly setup : 
+
+```r
+gert::git_config_global()
+```
+
+Then, initialize Git in your project
+In the Terminal, run : 
+
+```bash
+git init
+```
+
+If you use Positron, you can instead click on the "Git" tab, then click on "Initialize Git Repository" and follow all the steps.
+You can follow these small exercises to get you accounted to using git in your project :
+<https://rdatatoolbox.github.io/chapters/ex-git-1.html>
+<https://rdatatoolbox.github.io/chapters/ex-git-2.html>
